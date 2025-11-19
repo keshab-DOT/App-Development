@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Application Development\\consoleapp1\\ConsoleApp1.csproj": {}
+    "D:\\Application Development\\ConsoleApp1\\ConsoleApp1.csproj": {}
   },
   "projects": {
-    "D:\\Application Development\\consoleapp1\\ConsoleApp1.csproj": {
+    "D:\\Application Development\\ConsoleApp1\\ConsoleApp1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Application Development\\consoleapp1\\ConsoleApp1.csproj",
+        "projectUniqueName": "D:\\Application Development\\ConsoleApp1\\ConsoleApp1.csproj",
         "projectName": "ConsoleApp1",
-        "projectPath": "D:\\Application Development\\consoleapp1\\ConsoleApp1.csproj",
+        "projectPath": "D:\\Application Development\\ConsoleApp1\\ConsoleApp1.csproj",
         "packagesPath": "C:\\Users\\default.LAPTOP-NJ5734C6\\.nuget\\packages\\",
-        "outputPath": "D:\\Application Development\\consoleapp1\\obj\\",
+        "outputPath": "D:\\Application Development\\ConsoleApp1\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\default.LAPTOP-NJ5734C6\\AppData\\Roaming\\NuGet\\NuGet.Config",

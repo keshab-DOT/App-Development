@@ -1,23 +1,92 @@
-﻿using System;
-using System.ComponentModel;
+﻿// using System;
+// using System.ComponentModel;
+// namespace consoleapp1
+// {
+//     class Program
+//     {
+//         public static void Main(string[] args)
+//         {
+//             // //Task 1
+//             // operators opt1 = new operators();
+//             // Console.WriteLine("Task 1");
+//             // Console.WriteLine("\nAddition: " + opt1.Addition(3, 4));
+//             // Console.WriteLine("Subtraction: " + opt1.Subtract(10, 4));
+//             // Console.WriteLine("Multiplication: " + opt1.Multiply(2.5, 3));
+//             // Console.WriteLine("Division: " + opt1.Divide(10, 2));
 
-class Program
-{
-    public static void Main(string[] args)
-    {
-        //Task 1
-        operators opt1 = new operators();
-        Console.WriteLine("Task 1");
-        Console.WriteLine("\nAddition: " + opt1.Addition(3, 4));
-        Console.WriteLine("Subtraction: " + opt1.Subtract(10, 4));
-        Console.WriteLine("Multiplication: " + opt1.Multiply(2.5, 3));
-        Console.WriteLine("Division: " + opt1.Divide(10, 2));
+
+//             // opt1.OddEvenFinder(7);
+//             // Console.WriteLine("\nTask 2");
+
+//             // NullOperators obj2 = new NullOperators();
+//             // obj2.PerformNullChecks();
+
+//             //wee4 task 1
+//             // Student s1 = new Student();
+//             // Student s2 = new Student();
+
+//             // s1.name = "Keshab";
+//             // s1.age = 21;
+//             // s1.address = "Itahari";
+
+//             // s2.name = "Bibek";
+//             // s2.age = 22;
+//             // s2.address = "Itahari";
+
+//             // Console.WriteLine("Student 1 Details:");
+//             // Console.WriteLine("Name: " + s1.name);
+//             // Console.WriteLine("Age: " + s1.age);
+//             // Console.WriteLine("Address: " + s1.address);
+
+//             // Console.WriteLine("\nStudent 2 Details:");
+//             // Console.WriteLine("Name: " + s2.name);
+//             // Console.WriteLine("Age: " + s2.age);
+//             // Console.WriteLine("Address: " + s2.address);
+
+//             // Console.WriteLine("\nSchool Name (Static Field): " + Student.schoolName);
 
 
-        opt1.OddEvenFinder(7);
-        Console.WriteLine("\nTask 2");
+//             // week 4 task 2
+//             // Calculator calc = new Calculator();
 
-        NullOperators obj2 = new NullOperators();
-        obj2.PerformNullChecks();
-    }
-}
+//             // calc.PrintWelcome();
+
+//             // int sum = calc.Add(10, 20);
+//             // Console.WriteLine("Addition: " + sum);
+
+//             // int product1 = calc.Multiply(5, 3);
+//             // Console.WriteLine("Multiplication (5*3): " + product1);
+
+//             // int product2 = calc.Multiply(7);
+//             // Console.WriteLine("Multiplication (7*1, default): " + product2);
+
+
+//             // week 4 task 3
+//             // Parameter demo = new Parameter();
+
+//             // int value = 5;
+//             // demo.Increase(ref value);
+//             // Console.WriteLine("After Increase: " + value);
+
+//             // string fullname;
+//             // demo.GetFullName(out fullname);
+//             // Console.WriteLine("Full Name: " + fullname);
+
+//             // int total = demo.SumAll(1, 2, 3, 4, 5);
+//             // Console.WriteLine("Sum of all numbers: " + total);
+
+//             // week 4 task 4
+//             // Player player1 = new Player();
+//             // Player player2 = new Player("keshab", 5, 100);
+
+//             // Console.WriteLine("Player 1 Details:");
+//             // Console.WriteLine("Name: " + player1.playerName);
+//             // Console.WriteLine("Level: " + player1.level);
+//             // Console.WriteLine("Health: " + player1.health);
+
+//             // Console.WriteLine("\nPlayer 2 Details:");
+//             // Console.WriteLine("Name: " + player2.playerName);
+//             // Console.WriteLine("Level: " + player2.level);
+//             // Console.WriteLine("Health: " + player2.health);
+//         }
+//     }

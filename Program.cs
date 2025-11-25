@@ -88,5 +88,66 @@
 //             // Console.WriteLine("Name: " + player2.playerName);
 //             // Console.WriteLine("Level: " + player2.level);
 //             // Console.WriteLine("Health: " + player2.health);
+
+//             // Week 5 Task 2
+//             // Create Car object
+//             // Car car = new Car();
+//             // car.Brand = "HILUX";
+//             // car.Speed = 120;
+//             // car.Seats = 5;
+
+//             // // Create Motorcycle object
+//             // Motorcycle moto = new Motorcycle();
+//             // moto.Brand = "Benali";
+//             // moto.Speed = 80;
+//             // moto.HasCarrier = true;
+
+//             // // Demonstrate code reusability
+//             // Console.WriteLine("\n--- Car Info ---");
+//             // car.Start();
+//             // car.DisplayInfo();
+//             // car.Stop();
+
+//             // Console.WriteLine("\n--- Motorcycle Info ---");
+//             // moto.Start();
+//             // moto.DisplayInfo();
+//             // moto.Stop();
+
+//             // Week 5 Task 3
+//             // Nepali Teacher object
+//             // NepaliTeacher nep = new NepaliTeacher();
+//             // nep.Name = "Keshab sigdel";
+//             // nep.Teaching();
+//             // nep.SalaryInfo();
+
+//             // Console.WriteLine();
+
+//             // // English Teacher
+//             // EnglishTeacher eng = new EnglishTeacher();
+//             // eng.Name = "Bibek sigdel";
+//             // eng.Teaching(); 
+//             // eng.SalaryInfo();
+
+//             // Week 5 task 4
+//             // Printer p = new Printer();
+
+//             // // Caling overloaded methods
+//             // p.Print("Kaizoku ne orewa naru!");
+//             // p.Print(12345);
+//             // p.Print("Printing multiple times!", 3);
+
+//             // Week 5 Task 5 with its sub tasks
+//             // ElectronicsStore store = new ElectronicsStore();
+
+//             // // Create devices
+//             // Laptop laptop = new Laptop("Dell", 10000);
+//             // Smartphone phone = new Smartphone("Samsung", 5000);
+
+//             // // Add devices to store
+//             // store.AddDevice(laptop);
+//             // store.AddDevice(phone);
+
+//             // // Show all devices with details and special methods
+//             // store.ShowAllDeviceDetails();
 //         }
 //     }

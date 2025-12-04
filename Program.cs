@@ -2,6 +2,8 @@
 // using System.ComponentModel;
 // namespace consoleapp1
 // {
+//     // Define the DiscountStrategy delegate
+//     delegate double DiscountStrategy(double price);
 //     class Program
 //     {
 //         public static void Main(string[] args)
@@ -150,4 +152,77 @@
 //             // // Show all devices with details and special methods
 //             // store.ShowAllDeviceDetails();
 //         }
+
+//         //Custome delegent week 6 task 2 
+//         // 2.1 Method that accepts original price + delegate strategy
+//         static double CalculateFinalPrice(double originalPrice, DiscountStrategy strategy)
+//         {
+//             return strategy(originalPrice);
+//         }
+
+//         // Define the FestivalDiscount method (20% off)
+//         static double FestivalDiscount(double price)
+//         {
+//             return price * 0.8;
+//         }
+
+//         // Define the SeasonalDiscount method (10% off)
+//         static double SeasonalDiscount(double price)
+//         {
+//             return price * 0.9;
+//         }
+
+//         // Define the NoDiscount method (no discount)
+//         static double NoDiscount(double price)
+//         {
+//             return price;
+//         }
+
+//         static void Main(string[] args)
+//         {
+//             // Prompt the user to insert the original price
+//             Console.Write("Enter the original price: ");
+//             double originalPrice;
+
+//             // Read and parse the input
+//             while (!double.TryParse(Console.ReadLine(), out originalPrice))
+//             {
+//                 Console.Write("Invalid input. Please enter a valid price: ");
+//             }
+
+//             // --- Using your original calls ---
+
+//             Console.WriteLine("\n=== Using Direct Delegate Calls ===");
+
+//             DiscountStrategy discount = FestivalDiscount;
+//             double discountedPrice = discount(originalPrice);
+//             Console.WriteLine("Festival Discount (20% off): " + discountedPrice);
+
+//             discount = SeasonalDiscount;
+//             discountedPrice = discount(originalPrice);
+//             Console.WriteLine("Seasonal Discount (10% off): " + discountedPrice);
+
+//             discount = NoDiscount;
+//             discountedPrice = discount(originalPrice);
+//             Console.WriteLine("No Discount: " + discountedPrice);
+
+
+//             // --- Using CalculateFinalPrice as required ---
+
+//             Console.WriteLine("\n=== Using CalculateFinalPrice Method ===");
+
+//             Console.WriteLine("Festival Discount (20% off): " +
+//                 CalculateFinalPrice(originalPrice, FestivalDiscount));
+
+//             Console.WriteLine("Seasonal Discount (10% off): " +
+//                 CalculateFinalPrice(originalPrice, SeasonalDiscount));
+
+//             Console.WriteLine("No Discount: " +
+//                 CalculateFinalPrice(originalPrice, NoDiscount));
+
+//             // 2.3 Lambda expression discount (30%)
+//             Console.WriteLine("30% Discount (Lambda): " +
+//                 CalculateFinalPrice(originalPrice, p => p * 0.7));
+//         }
 //     }
+// }
